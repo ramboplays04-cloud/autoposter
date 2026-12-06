@@ -2822,7 +2822,9 @@
     "2026-12-05": [
      "23:00"
     ],
-    "2026-12-06": []
+    "2026-12-06": [
+     "23:00"
+    ]
    },
    "last_checked": "2026-12-06 22:48",
    "first_done": true,
@@ -4998,7 +5000,9 @@
     "2026-12-05": [
      "23:00"
     ],
-    "2026-12-06": []
+    "2026-12-06": [
+     "23:00"
+    ]
    },
    "last_checked": "2026-12-06 22:48",
    "first_done": true,
@@ -7074,7 +7078,9 @@
     "2026-12-05": [
      "23:00"
     ],
-    "2026-12-06": []
+    "2026-12-06": [
+     "23:00"
+    ]
    },
    "last_checked": "2026-12-06 22:49",
    "first_done": true,
@@ -8491,7 +8497,9 @@
     "2026-12-05": [
      "23:00"
     ],
-    "2026-12-06": []
+    "2026-12-06": [
+     "23:00"
+    ]
    },
    "last_checked": "2026-12-06 22:49",
    "first_done": true,
@@ -10237,7 +10245,9 @@
     "2026-12-05": [
      "23:00"
     ],
-    "2026-12-06": []
+    "2026-12-06": [
+     "23:00"
+    ]
    },
    "last_checked": "2026-12-06 22:49",
    "first_done": true,
@@ -12706,7 +12716,9 @@
     "2026-12-05": [
      "23:00"
     ],
-    "2026-12-06": []
+    "2026-12-06": [
+     "23:00"
+    ]
    },
    "last_checked": "2026-12-06 22:49",
    "first_done": true,
@@ -16744,7 +16756,9 @@
     "2026-12-05": [
      "23:00"
     ],
-    "2026-12-06": []
+    "2026-12-06": [
+     "23:00"
+    ]
    },
    "last_checked": "2026-12-06 22:49",
    "first_done": true,
@@ -16752,6 +16766,48 @@
   }
  },
  "log": [
+  {
+   "t": "2026-12-06 23:00",
+   "l": "info",
+   "a": "amwjrmh1ckfrk",
+   "m": "23:00 slot skipped - Facebook is paused, videos stay in the queue for the next slot"
+  },
+  {
+   "t": "2026-12-06 23:00",
+   "l": "info",
+   "a": "amwjr264mgsn0",
+   "m": "23:00 slot skipped - Facebook is paused, videos stay in the queue for the next slot"
+  },
+  {
+   "t": "2026-12-06 23:00",
+   "l": "info",
+   "a": "amwjqyrg9oct3",
+   "m": "23:00 slot skipped - Facebook is paused, videos stay in the queue for the next slot"
+  },
+  {
+   "t": "2026-12-06 23:00",
+   "l": "info",
+   "a": "amwjqxz5jin1q",
+   "m": "23:00 slot skipped - Facebook is paused, videos stay in the queue for the next slot"
+  },
+  {
+   "t": "2026-12-06 23:00",
+   "l": "info",
+   "a": "amwjqsilru89u",
+   "m": "23:00 slot skipped - Facebook is paused, videos stay in the queue for the next slot"
+  },
+  {
+   "t": "2026-12-06 23:00",
+   "l": "info",
+   "a": "amwjqa6cruod7",
+   "m": "23:00 slot skipped - Facebook is paused, videos stay in the queue for the next slot"
+  },
+  {
+   "t": "2026-12-06 23:00",
+   "l": "info",
+   "a": "amwcd8ml6ywwg",
+   "m": "23:00 slot skipped - Facebook is paused, videos stay in the queue for the next slot"
+  },
   {
    "t": "2026-12-06 22:49",
    "l": "info",
@@ -18509,51 +18565,9 @@
    "l": "info",
    "a": "amwjqsilru89u",
    "m": "check done: 0 new videos added to queue"
-  },
-  {
-   "t": "2026-11-25 08:00",
-   "l": "info",
-   "a": "amwjqa6cruod7",
-   "m": "check done: 0 new videos added to queue"
-  },
-  {
-   "t": "2026-11-25 08:00",
-   "l": "info",
-   "a": "amwcd8ml6ywwg",
-   "m": "check done: 2 new videos added to queue"
-  },
-  {
-   "t": "2026-11-25 08:00",
-   "l": "info",
-   "a": "",
-   "m": "GitHub skipped runs for 7.7 hours (now running again)"
-  },
-  {
-   "t": "2026-11-25 00:19",
-   "l": "info",
-   "a": "amwjrmh1ckfrk",
-   "m": "check done: 0 new videos added to queue"
-  },
-  {
-   "t": "2026-11-25 00:19",
-   "l": "info",
-   "a": "amwjr264mgsn0",
-   "m": "check done: 0 new videos added to queue"
-  },
-  {
-   "t": "2026-11-25 00:19",
-   "l": "info",
-   "a": "amwjqyrg9oct3",
-   "m": "check done: 0 new videos added to queue"
-  },
-  {
-   "t": "2026-11-25 00:19",
-   "l": "info",
-   "a": "amwjqxz5jin1q",
-   "m": "check done: 0 new videos added to queue"
   }
  ],
- "last_run": "2026-12-06 22:49",
+ "last_run": "2026-12-06 23:00",
  "last_action": "auto",
  "fb_conn": "b486622699c168b0",
  "posted_ids": [
