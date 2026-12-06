@@ -7,9 +7,12 @@
      "url": "https://www.tiktok.com/@freakbobivy/video/7310459363464924446",
      "caption": "can i get a kiss?",
      "views": 6088,
-     "status": "new",
+     "status": "uploaded",
      "attempts": 0,
-     "found": "2026-11-12 00:48"
+     "found": "2026-11-12 00:48",
+     "yt": "ZW8xnFYf4qU",
+     "uploaded": "2026-12-07 02:29",
+     "error": ""
     },
     {
      "id": "7323488685733760287",
@@ -227,9 +230,12 @@
      "url": "https://www.tiktok.com/@freakbobivy/video/7509307840603901230",
      "caption": "awoo",
      "views": 6260,
-     "status": "new",
+     "status": "uploaded",
      "attempts": 0,
-     "found": "2026-11-12 00:48"
+     "found": "2026-11-12 00:48",
+     "yt": "FDRhU9Mu9KM",
+     "uploaded": "2026-12-07 02:29",
+     "error": ""
     },
     {
      "id": "7511883174193024302",
@@ -903,18 +909,18 @@
     "7714746042628984094"
    ],
    "slots": {
-    "2026-12-04": [
-     "00:55"
-    ],
     "2026-12-05": [
      "00:55"
     ],
     "2026-12-06": [
      "00:55"
+    ],
+    "2026-12-07": [
+     "00:55"
     ]
    },
    "owed": 0,
-   "last_checked": "2026-12-06 18:20",
+   "last_checked": "2026-12-07 02:28",
    "first_done": true
   }
  },
@@ -968,9 +974,35 @@
   "7714746042628984094",
   "7526107342576880910",
   "7520085047127461175",
-  "7501130779901070634"
+  "7501130779901070634",
+  "7509307840603901230",
+  "7310459363464924446"
  ],
  "log": [
+  {
+   "t": "2026-12-07 02:29",
+   "l": "success",
+   "a": "ymwcj6ohxpfxo",
+   "m": "video 924446 -> freakbobivy uploaded (youtu.be/ZW8xnFYf4qU)"
+  },
+  {
+   "t": "2026-12-07 02:29",
+   "l": "success",
+   "a": "ymwcj6ohxpfxo",
+   "m": "video 901230 -> freakbobivy uploaded (youtu.be/FDRhU9Mu9KM)"
+  },
+  {
+   "t": "2026-12-07 02:28",
+   "l": "info",
+   "a": "ymwcj6ohxpfxo",
+   "m": "00:55 slot - 2 video(s) to upload"
+  },
+  {
+   "t": "2026-12-07 02:28",
+   "l": "info",
+   "a": "ymwcj6ohxpfxo",
+   "m": "check done: 0 new videos added to queue"
+  },
   {
    "t": "2026-12-06 18:20",
    "l": "info",
@@ -1998,23 +2030,23 @@
    "m": "check done: 71 new videos added to queue"
   }
  ],
- "last_run": "2026-12-06 18:20",
+ "last_run": "2026-12-07 02:29",
  "last_action": "auto",
  "daily": {
-  "2026-12-04": {
-   "UCuHYwTa4Mr6Bnp8Pqfc3HIA": 2
-  },
   "2026-12-05": {
    "UCuHYwTa4Mr6Bnp8Pqfc3HIA": 2
   },
   "2026-12-06": {
+   "UCuHYwTa4Mr6Bnp8Pqfc3HIA": 2
+  },
+  "2026-12-07": {
    "UCuHYwTa4Mr6Bnp8Pqfc3HIA": 2
   }
  },
  "channels_status": {
   "UCuHYwTa4Mr6Bnp8Pqfc3HIA": {
    "ok": true,
-   "t": "2026-12-06 03:50"
+   "t": "2026-12-07 02:29"
   }
  }
 }
