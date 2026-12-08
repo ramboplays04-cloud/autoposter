@@ -2580,6 +2580,24 @@
      "status": "new",
      "attempts": 0,
      "found": "2026-12-08 12:36"
+    },
+    {
+     "id": "7707629337150885150",
+     "url": "https://www.tiktok.com/@a_biology_teacher/video/7707629337150885150",
+     "caption": "MCQ: Epistasis #genetics #science #stem #biology #learnontiktokcontest",
+     "dur": 108,
+     "status": "new",
+     "attempts": 0,
+     "found": "2026-12-09 00:45"
+    },
+    {
+     "id": "7708403968820399391",
+     "url": "https://www.tiktok.com/@a_biology_teacher/video/7708403968820399391",
+     "caption": "MCQ: Gene Mapping #science #stem #biology #genetics #learnontiktokcontest",
+     "dur": 71,
+     "status": "new",
+     "attempts": 0,
+     "found": "2026-12-09 00:45"
     }
    ],
    "seen": [
@@ -2875,16 +2893,16 @@
     "7707629303847980318",
     "7708403948138302751",
     "7716651199516183839",
-    "7716697954240761119"
+    "7716697954240761119",
+    "7707629337150885150",
+    "7708403968820399391"
    ],
    "slots": {
-    "2026-12-06": [
-     "23:00"
-    ],
     "2026-12-07": [],
-    "2026-12-08": []
+    "2026-12-08": [],
+    "2026-12-09": []
    },
-   "last_checked": "2026-12-08 12:36",
+   "last_checked": "2026-12-09 00:45",
    "first_done": true,
    "scan_fail": 0
   },
@@ -5054,13 +5072,11 @@
     "7715856227003075873"
    ],
    "slots": {
-    "2026-12-06": [
-     "23:00"
-    ],
     "2026-12-07": [],
-    "2026-12-08": []
+    "2026-12-08": [],
+    "2026-12-09": []
    },
-   "last_checked": "2026-12-08 12:36",
+   "last_checked": "2026-12-09 00:45",
    "first_done": true,
    "scan_fail": 0
   },
@@ -7130,13 +7146,11 @@
     "7705073056397462814"
    ],
    "slots": {
-    "2026-12-06": [
-     "23:00"
-    ],
     "2026-12-07": [],
-    "2026-12-08": []
+    "2026-12-08": [],
+    "2026-12-09": []
    },
-   "last_checked": "2026-12-08 12:36",
+   "last_checked": "2026-12-09 00:45",
    "first_done": true,
    "scan_fail": 0
   },
@@ -8557,13 +8571,11 @@
     "7716665427060952333"
    ],
    "slots": {
-    "2026-12-06": [
-     "23:00"
-    ],
     "2026-12-07": [],
-    "2026-12-08": []
+    "2026-12-08": [],
+    "2026-12-09": []
    },
-   "last_checked": "2026-12-08 12:36",
+   "last_checked": "2026-12-09 00:45",
    "first_done": true,
    "scan_fail": 0
   },
@@ -10149,6 +10161,15 @@
      "status": "new",
      "attempts": 0,
      "found": "2026-12-08 02:45"
+    },
+    {
+     "id": "7716971516377795873",
+     "url": "https://www.tiktok.com/@studygermandaily/video/7716971516377795873",
+     "caption": "🇩🇪 abhauen, umhauen, verhauen, reinhauen #studygerman #learngerman #deutschlernen #fyp ",
+     "dur": 99,
+     "status": "new",
+     "attempts": 0,
+     "found": "2026-12-09 00:45"
     }
    ],
    "seen": [
@@ -10320,16 +10341,15 @@
     "7715497283307064615",
     "7715498174948855073",
     "7716603534665354529",
-    "7716603807836261671"
+    "7716603807836261671",
+    "7716971516377795873"
    ],
    "slots": {
-    "2026-12-06": [
-     "23:00"
-    ],
     "2026-12-07": [],
-    "2026-12-08": []
+    "2026-12-08": [],
+    "2026-12-09": []
    },
-   "last_checked": "2026-12-08 12:36",
+   "last_checked": "2026-12-09 00:45",
    "first_done": true,
    "scan_fail": 0
   },
@@ -12599,6 +12619,15 @@
      "status": "new",
      "attempts": 0,
      "found": "2026-12-08 12:36"
+    },
+    {
+     "id": "7717010938364267807",
+     "url": "https://www.tiktok.com/@thatvegancowgirl/video/7717010938364267807",
+     "caption": "I genuinely hope nobody ever has to know what this feels like and if you do, I see you and love you. #loss #pregnancyafterloss #fyp #stillbirth #birthtrauma ",
+     "dur": 88,
+     "status": "new",
+     "attempts": 0,
+     "found": "2026-12-09 00:46"
     }
    ],
    "seen": [
@@ -12819,16 +12848,15 @@
     "7716012789596245279",
     "7716378099096554765",
     "7716721890445757710",
-    "7716749600937315614"
+    "7716749600937315614",
+    "7717010938364267807"
    ],
    "slots": {
-    "2026-12-06": [
-     "23:00"
-    ],
     "2026-12-07": [],
-    "2026-12-08": []
+    "2026-12-08": [],
+    "2026-12-09": []
    },
-   "last_checked": "2026-12-08 12:36",
+   "last_checked": "2026-12-09 00:46",
    "first_done": true,
    "scan_fail": 0
   },
@@ -16860,18 +16888,64 @@
     "7715495059688262934"
    ],
    "slots": {
-    "2026-12-06": [
-     "23:00"
-    ],
     "2026-12-07": [],
-    "2026-12-08": []
+    "2026-12-08": [],
+    "2026-12-09": []
    },
-   "last_checked": "2026-12-08 12:36",
+   "last_checked": "2026-12-09 00:46",
    "first_done": true,
    "scan_fail": 0
   }
  },
  "log": [
+  {
+   "t": "2026-12-09 00:46",
+   "l": "info",
+   "a": "amwjrmh1ckfrk",
+   "m": "check done: 0 new videos added to queue"
+  },
+  {
+   "t": "2026-12-09 00:46",
+   "l": "info",
+   "a": "amwjr264mgsn0",
+   "m": "check done: 1 new videos added to queue"
+  },
+  {
+   "t": "2026-12-09 00:45",
+   "l": "info",
+   "a": "amwjqyrg9oct3",
+   "m": "check done: 1 new videos added to queue"
+  },
+  {
+   "t": "2026-12-09 00:45",
+   "l": "info",
+   "a": "amwjqxz5jin1q",
+   "m": "check done: 0 new videos added to queue"
+  },
+  {
+   "t": "2026-12-09 00:45",
+   "l": "info",
+   "a": "amwjqsilru89u",
+   "m": "check done: 0 new videos added to queue"
+  },
+  {
+   "t": "2026-12-09 00:45",
+   "l": "info",
+   "a": "amwjqa6cruod7",
+   "m": "check done: 0 new videos added to queue"
+  },
+  {
+   "t": "2026-12-09 00:45",
+   "l": "info",
+   "a": "amwcd8ml6ywwg",
+   "m": "check done: 2 new videos added to queue"
+  },
+  {
+   "t": "2026-12-09 00:45",
+   "l": "info",
+   "a": "",
+   "m": "GitHub skipped runs for 12.2 hours (now running again)"
+  },
   {
    "t": "2026-12-08 12:36",
    "l": "info",
@@ -18623,57 +18697,9 @@
    "l": "success",
    "a": "amwjr264mgsn0",
    "m": "video 333791 -> doriasglam uploaded (reel)"
-  },
-  {
-   "t": "2026-11-25 23:33",
-   "l": "success",
-   "a": "amwjr264mgsn0",
-   "m": "video 050399 -> doriasglam uploaded (reel)"
-  },
-  {
-   "t": "2026-11-25 23:33",
-   "l": "info",
-   "a": "amwjr264mgsn0",
-   "m": "23:00 slot - starting upload"
-  },
-  {
-   "t": "2026-11-25 23:28",
-   "l": "success",
-   "a": "amwjqyrg9oct3",
-   "m": "video 348577 -> studygermandaily uploaded (reel)"
-  },
-  {
-   "t": "2026-11-25 23:26",
-   "l": "success",
-   "a": "amwjqyrg9oct3",
-   "m": "video 436321 -> studygermandaily uploaded (reel)"
-  },
-  {
-   "t": "2026-11-25 23:26",
-   "l": "info",
-   "a": "amwjqyrg9oct3",
-   "m": "23:00 slot - starting upload"
-  },
-  {
-   "t": "2026-11-25 23:23",
-   "l": "success",
-   "a": "amwjqxz5jin1q",
-   "m": "video 870350 -> shootingcanons uploaded (reel)"
-  },
-  {
-   "t": "2026-11-25 23:21",
-   "l": "info",
-   "a": "amwjqxz5jin1q",
-   "m": "video 731213 skipped - the same video is already on the Page"
-  },
-  {
-   "t": "2026-11-25 23:20",
-   "l": "success",
-   "a": "amwjqxz5jin1q",
-   "m": "video 657101 -> shootingcanons uploaded (reel)"
   }
  ],
- "last_run": "2026-12-08 12:36",
+ "last_run": "2026-12-09 00:46",
  "last_action": "auto",
  "fb_conn": "b486622699c168b0",
  "posted_ids": [
