@@ -2598,6 +2598,15 @@
      "status": "new",
      "attempts": 0,
      "found": "2026-12-09 00:45"
+    },
+    {
+     "id": "7717028918896774430",
+     "url": "https://www.tiktok.com/@a_biology_teacher/video/7717028918896774430",
+     "caption": "Extraplot 12-8-26 #science #stem #graph #dailygames #extraplot ",
+     "dur": 81,
+     "status": "new",
+     "attempts": 0,
+     "found": "2026-12-09 09:43"
     }
    ],
    "seen": [
@@ -2895,14 +2904,15 @@
     "7716651199516183839",
     "7716697954240761119",
     "7707629337150885150",
-    "7708403968820399391"
+    "7708403968820399391",
+    "7717028918896774430"
    ],
    "slots": {
     "2026-12-07": [],
     "2026-12-08": [],
     "2026-12-09": []
    },
-   "last_checked": "2026-12-09 00:45",
+   "last_checked": "2026-12-09 09:43",
    "first_done": true,
    "scan_fail": 0
   },
@@ -5076,7 +5086,7 @@
     "2026-12-08": [],
     "2026-12-09": []
    },
-   "last_checked": "2026-12-09 00:45",
+   "last_checked": "2026-12-09 09:43",
    "first_done": true,
    "scan_fail": 0
   },
@@ -7150,7 +7160,7 @@
     "2026-12-08": [],
     "2026-12-09": []
    },
-   "last_checked": "2026-12-09 00:45",
+   "last_checked": "2026-12-09 09:43",
    "first_done": true,
    "scan_fail": 0
   },
@@ -8575,7 +8585,7 @@
     "2026-12-08": [],
     "2026-12-09": []
    },
-   "last_checked": "2026-12-09 00:45",
+   "last_checked": "2026-12-09 09:43",
    "first_done": true,
    "scan_fail": 0
   },
@@ -10349,7 +10359,7 @@
     "2026-12-08": [],
     "2026-12-09": []
    },
-   "last_checked": "2026-12-09 00:45",
+   "last_checked": "2026-12-09 09:43",
    "first_done": true,
    "scan_fail": 0
   },
@@ -12628,6 +12638,24 @@
      "status": "new",
      "attempts": 0,
      "found": "2026-12-09 00:46"
+    },
+    {
+     "id": "7717091773511699743",
+     "url": "https://www.tiktok.com/@thatvegancowgirl/video/7717091773511699743",
+     "caption": "is this the start to my fitness journey? lol. I’m super proud of myself, this was fun! #pilates #postpartumbody #postpartumbody #6monthspostpartum #momsoftiktok @Djerf Avenue ",
+     "dur": 84,
+     "status": "new",
+     "attempts": 0,
+     "found": "2026-12-09 09:43"
+    },
+    {
+     "id": "7717108641354026254",
+     "url": "https://www.tiktok.com/@thatvegancowgirl/video/7717108641354026254",
+     "caption": "Bella is always with us 🤎 code TIFFANYP15 gets you 15% off your order at Milk Barn Kids #lifeafterloss #kidsclothing #matchingoutfits #fyp #motherhood ",
+     "dur": 35,
+     "status": "new",
+     "attempts": 0,
+     "found": "2026-12-09 09:43"
     }
    ],
    "seen": [
@@ -12849,14 +12877,16 @@
     "7716378099096554765",
     "7716721890445757710",
     "7716749600937315614",
-    "7717010938364267807"
+    "7717010938364267807",
+    "7717091773511699743",
+    "7717108641354026254"
    ],
    "slots": {
     "2026-12-07": [],
     "2026-12-08": [],
     "2026-12-09": []
    },
-   "last_checked": "2026-12-09 00:46",
+   "last_checked": "2026-12-09 09:43",
    "first_done": true,
    "scan_fail": 0
   },
@@ -16892,12 +16922,60 @@
     "2026-12-08": [],
     "2026-12-09": []
    },
-   "last_checked": "2026-12-09 00:46",
+   "last_checked": "2026-12-09 09:43",
    "first_done": true,
    "scan_fail": 0
   }
  },
  "log": [
+  {
+   "t": "2026-12-09 09:43",
+   "l": "info",
+   "a": "amwjrmh1ckfrk",
+   "m": "check done: 0 new videos added to queue"
+  },
+  {
+   "t": "2026-12-09 09:43",
+   "l": "info",
+   "a": "amwjr264mgsn0",
+   "m": "check done: 2 new videos added to queue"
+  },
+  {
+   "t": "2026-12-09 09:43",
+   "l": "info",
+   "a": "amwjqyrg9oct3",
+   "m": "check done: 0 new videos added to queue"
+  },
+  {
+   "t": "2026-12-09 09:43",
+   "l": "info",
+   "a": "amwjqxz5jin1q",
+   "m": "check done: 0 new videos added to queue"
+  },
+  {
+   "t": "2026-12-09 09:43",
+   "l": "info",
+   "a": "amwjqsilru89u",
+   "m": "check done: 0 new videos added to queue"
+  },
+  {
+   "t": "2026-12-09 09:43",
+   "l": "info",
+   "a": "amwjqa6cruod7",
+   "m": "check done: 0 new videos added to queue"
+  },
+  {
+   "t": "2026-12-09 09:43",
+   "l": "info",
+   "a": "amwcd8ml6ywwg",
+   "m": "check done: 1 new videos added to queue"
+  },
+  {
+   "t": "2026-12-09 09:43",
+   "l": "info",
+   "a": "",
+   "m": "GitHub skipped runs for 9.0 hours (now running again)"
+  },
   {
    "t": "2026-12-09 00:46",
    "l": "info",
@@ -18649,57 +18727,9 @@
    "l": "info",
    "a": "amwjr264mgsn0",
    "m": "check done: 0 new videos added to queue"
-  },
-  {
-   "t": "2026-11-26 03:25",
-   "l": "info",
-   "a": "amwjqyrg9oct3",
-   "m": "check done: 0 new videos added to queue"
-  },
-  {
-   "t": "2026-11-26 03:25",
-   "l": "info",
-   "a": "amwjqxz5jin1q",
-   "m": "check done: 1 new videos added to queue"
-  },
-  {
-   "t": "2026-11-26 03:25",
-   "l": "info",
-   "a": "amwjqsilru89u",
-   "m": "check done: 0 new videos added to queue"
-  },
-  {
-   "t": "2026-11-26 03:25",
-   "l": "info",
-   "a": "amwjqa6cruod7",
-   "m": "check done: 0 new videos added to queue"
-  },
-  {
-   "t": "2026-11-26 03:25",
-   "l": "info",
-   "a": "amwcd8ml6ywwg",
-   "m": "check done: 0 new videos added to queue"
-  },
-  {
-   "t": "2026-11-26 03:25",
-   "l": "info",
-   "a": "",
-   "m": "GitHub skipped runs for 3.8 hours (now running again)"
-  },
-  {
-   "t": "2026-11-25 23:35",
-   "l": "info",
-   "a": "",
-   "m": "1 Page(s) left - they will upload in the next run (keeps the gaps safe)"
-  },
-  {
-   "t": "2026-11-25 23:35",
-   "l": "success",
-   "a": "amwjr264mgsn0",
-   "m": "video 333791 -> doriasglam uploaded (reel)"
   }
  ],
- "last_run": "2026-12-09 00:46",
+ "last_run": "2026-12-09 09:43",
  "last_action": "auto",
  "fb_conn": "b486622699c168b0",
  "posted_ids": [
