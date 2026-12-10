@@ -87,11 +87,14 @@
     {
      "id": "7428880307572477226",
      "url": "https://www.tiktok.com/@freakbobivy/video/7428880307572477226",
-     "caption": "",
+     "caption": "TikTok video #7428880307572477226",
      "views": 5288,
-     "status": "new",
+     "status": "uploaded",
      "attempts": 0,
-     "found": "2026-11-12 00:48"
+     "found": "2026-11-12 00:48",
+     "yt": "d0VyyL-CeLI",
+     "uploaded": "2026-12-10 07:55",
+     "error": ""
     },
     {
      "id": "7433187004621327659",
@@ -210,11 +213,14 @@
     {
      "id": "7484838565789093166",
      "url": "https://www.tiktok.com/@freakbobivy/video/7484838565789093166",
-     "caption": "",
+     "caption": "TikTok video #7484838565789093166",
      "views": 5126,
-     "status": "new",
+     "status": "uploaded",
      "attempts": 0,
-     "found": "2026-11-12 00:48"
+     "found": "2026-11-12 00:48",
+     "yt": "CMXL6hLj4e0",
+     "uploaded": "2026-12-10 07:55",
+     "error": ""
     },
     {
      "id": "7500073149862612266",
@@ -921,18 +927,18 @@
     "7714746042628984094"
    ],
    "slots": {
-    "2026-12-07": [
-     "00:55"
-    ],
     "2026-12-08": [
      "00:55"
     ],
     "2026-12-09": [
      "00:55"
+    ],
+    "2026-12-10": [
+     "00:55"
     ]
    },
    "owed": 0,
-   "last_checked": "2026-12-09 16:59",
+   "last_checked": "2026-12-10 07:55",
    "first_done": true
   }
  },
@@ -992,9 +998,35 @@
   "7437680244276055342",
   "7438053859878243630",
   "7438510521239948590",
-  "7454723380017712430"
+  "7454723380017712430",
+  "7428880307572477226",
+  "7484838565789093166"
  ],
  "log": [
+  {
+   "t": "2026-12-10 07:55",
+   "l": "success",
+   "a": "ymwcj6ohxpfxo",
+   "m": "video 093166 -> freakbobivy uploaded (youtu.be/CMXL6hLj4e0)"
+  },
+  {
+   "t": "2026-12-10 07:55",
+   "l": "success",
+   "a": "ymwcj6ohxpfxo",
+   "m": "video 477226 -> freakbobivy uploaded (youtu.be/d0VyyL-CeLI)"
+  },
+  {
+   "t": "2026-12-10 07:55",
+   "l": "info",
+   "a": "ymwcj6ohxpfxo",
+   "m": "00:55 slot - 2 video(s) to upload"
+  },
+  {
+   "t": "2026-12-10 07:55",
+   "l": "info",
+   "a": "ymwcj6ohxpfxo",
+   "m": "check done: 0 new videos added to queue"
+  },
   {
    "t": "2026-12-09 16:59",
    "l": "info",
@@ -2118,23 +2150,23 @@
    "m": "check done: 71 new videos added to queue"
   }
  ],
- "last_run": "2026-12-09 16:59",
+ "last_run": "2026-12-10 07:55",
  "last_action": "auto",
  "daily": {
-  "2026-12-07": {
-   "UCuHYwTa4Mr6Bnp8Pqfc3HIA": 2
-  },
   "2026-12-08": {
    "UCuHYwTa4Mr6Bnp8Pqfc3HIA": 2
   },
   "2026-12-09": {
+   "UCuHYwTa4Mr6Bnp8Pqfc3HIA": 2
+  },
+  "2026-12-10": {
    "UCuHYwTa4Mr6Bnp8Pqfc3HIA": 2
   }
  },
  "channels_status": {
   "UCuHYwTa4Mr6Bnp8Pqfc3HIA": {
    "ok": true,
-   "t": "2026-12-09 05:42"
+   "t": "2026-12-10 07:55"
   }
  }
 }
