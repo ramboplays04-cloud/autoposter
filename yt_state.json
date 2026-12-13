@@ -113,27 +113,34 @@
      "url": "https://www.tiktok.com/@freakbobivy/video/7435790748496235822",
      "caption": "highest in the room 🤩",
      "views": 4290,
-     "status": "new",
+     "status": "uploaded",
      "attempts": 0,
-     "found": "2026-11-12 00:48"
+     "found": "2026-11-12 00:48",
+     "yt": "ZIOoR8OPk0w",
+     "uploaded": "2026-12-13 12:04",
+     "error": ""
     },
     {
      "id": "7435794672598945066",
      "url": "https://www.tiktok.com/@freakbobivy/video/7435794672598945066",
      "caption": "6 eggrolls for breakfast",
      "views": 3850,
-     "status": "new",
+     "status": "uploaded",
      "attempts": 0,
-     "found": "2026-11-12 00:48"
+     "found": "2026-11-12 00:48",
+     "yt": "H8T7EdklHTg",
+     "uploaded": "2026-12-13 12:04",
+     "error": ""
     },
     {
      "id": "7435910877213363502",
      "url": "https://www.tiktok.com/@freakbobivy/video/7435910877213363502",
      "caption": "",
      "views": 4344,
-     "status": "new",
-     "attempts": 0,
-     "found": "2026-11-12 00:48"
+     "status": "failed",
+     "attempts": 3,
+     "found": "2026-11-12 00:48",
+     "error": "ERROR: [TikTok] 7435910877213363502: Your IP address is blocked from accessing this post"
     },
     {
      "id": "7436180982178368814",
@@ -939,18 +946,18 @@
     "7714746042628984094"
    ],
    "slots": {
-    "2026-12-10": [
-     "00:55"
-    ],
     "2026-12-11": [
      "00:55"
     ],
     "2026-12-12": [
      "00:55"
+    ],
+    "2026-12-13": [
+     "00:55"
     ]
    },
    "owed": 0,
-   "last_checked": "2026-12-12 22:19",
+   "last_checked": "2026-12-13 12:04",
    "first_done": true
   }
  },
@@ -1016,9 +1023,53 @@
   "7500073149862612266",
   "7433187004621327659",
   "7712701964395629837",
-  "7436315405989317931"
+  "7436315405989317931",
+  "7435790748496235822",
+  "7435794672598945066"
  ],
  "log": [
+  {
+   "t": "2026-12-13 12:04",
+   "l": "success",
+   "a": "ymwcj6ohxpfxo",
+   "m": "video 945066 -> freakbobivy uploaded (youtu.be/H8T7EdklHTg)"
+  },
+  {
+   "t": "2026-12-13 12:04",
+   "l": "success",
+   "a": "ymwcj6ohxpfxo",
+   "m": "video 235822 -> freakbobivy uploaded (youtu.be/ZIOoR8OPk0w)"
+  },
+  {
+   "t": "2026-12-13 12:04",
+   "l": "error",
+   "a": "ymwcj6ohxpfxo",
+   "m": "video 363502 fail (3/3) - ERROR: [TikTok] 7435910877213363502: Your IP address is blocked from accessing this post"
+  },
+  {
+   "t": "2026-12-13 12:04",
+   "l": "error",
+   "a": "ymwcj6ohxpfxo",
+   "m": "video 363502 fail (2/3) - ERROR: [TikTok] 7435910877213363502: Your IP address is blocked from accessing this post"
+  },
+  {
+   "t": "2026-12-13 12:04",
+   "l": "error",
+   "a": "ymwcj6ohxpfxo",
+   "m": "video 363502 fail (1/3) - ERROR: [TikTok] 7435910877213363502: Your IP address is blocked from accessing this post"
+  },
+  {
+   "t": "2026-12-13 12:04",
+   "l": "info",
+   "a": "ymwcj6ohxpfxo",
+   "m": "00:55 slot - 2 video(s) to upload"
+  },
+  {
+   "t": "2026-12-13 12:04",
+   "l": "info",
+   "a": "ymwcj6ohxpfxo",
+   "m": "check done: 0 new videos added to queue"
+  },
   {
    "t": "2026-12-12 22:19",
    "l": "info",
@@ -2226,23 +2277,23 @@
    "m": "check done: 71 new videos added to queue"
   }
  ],
- "last_run": "2026-12-12 22:19",
+ "last_run": "2026-12-13 12:04",
  "last_action": "auto",
  "daily": {
-  "2026-12-10": {
-   "UCuHYwTa4Mr6Bnp8Pqfc3HIA": 2
-  },
   "2026-12-11": {
    "UCuHYwTa4Mr6Bnp8Pqfc3HIA": 2
   },
   "2026-12-12": {
+   "UCuHYwTa4Mr6Bnp8Pqfc3HIA": 2
+  },
+  "2026-12-13": {
    "UCuHYwTa4Mr6Bnp8Pqfc3HIA": 2
   }
  },
  "channels_status": {
   "UCuHYwTa4Mr6Bnp8Pqfc3HIA": {
    "ok": true,
-   "t": "2026-12-12 07:24"
+   "t": "2026-12-13 12:04"
   }
  }
 }
