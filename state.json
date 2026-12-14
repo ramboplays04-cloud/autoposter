@@ -2715,6 +2715,15 @@
      "status": "new",
      "attempts": 0,
      "found": "2026-12-13 19:58"
+    },
+    {
+     "id": "7710667651743485215",
+     "url": "https://www.tiktok.com/@a_biology_teacher/video/7710667651743485215",
+     "caption": "MCQ: DNA #genetics #science #stem #biology #learnontiktokcontest",
+     "dur": 53,
+     "status": "new",
+     "attempts": 0,
+     "found": "2026-12-14 10:36"
     }
    ],
    "seen": [
@@ -3025,16 +3034,15 @@
     "7709869083029703966",
     "7709519142461754654",
     "7709869087362485535",
-    "7710230638808419614"
+    "7710230638808419614",
+    "7710667651743485215"
    ],
    "slots": {
-    "2026-12-11": [
-     "23:00"
-    ],
     "2026-12-12": [],
-    "2026-12-13": []
+    "2026-12-13": [],
+    "2026-12-14": []
    },
-   "last_checked": "2026-12-13 19:58",
+   "last_checked": "2026-12-14 10:36",
    "first_done": true,
    "scan_fail": 0
   },
@@ -5204,13 +5212,11 @@
     "7715856227003075873"
    ],
    "slots": {
-    "2026-12-11": [
-     "23:00"
-    ],
     "2026-12-12": [],
-    "2026-12-13": []
+    "2026-12-13": [],
+    "2026-12-14": []
    },
-   "last_checked": "2026-12-13 19:58",
+   "last_checked": "2026-12-14 10:36",
    "first_done": true,
    "scan_fail": 0
   },
@@ -7300,13 +7306,11 @@
     "7718560496433057054"
    ],
    "slots": {
-    "2026-12-11": [
-     "23:00"
-    ],
     "2026-12-12": [],
-    "2026-12-13": []
+    "2026-12-13": [],
+    "2026-12-14": []
    },
-   "last_checked": "2026-12-13 19:58",
+   "last_checked": "2026-12-14 10:36",
    "first_done": true,
    "scan_fail": 0
   },
@@ -8757,13 +8761,11 @@
     "7718202459688013070"
    ],
    "slots": {
-    "2026-12-11": [
-     "23:00"
-    ],
     "2026-12-12": [],
-    "2026-12-13": []
+    "2026-12-13": [],
+    "2026-12-14": []
    },
-   "last_checked": "2026-12-13 19:58",
+   "last_checked": "2026-12-14 10:36",
    "first_done": true,
    "scan_fail": 0
   },
@@ -10543,13 +10545,11 @@
     "7717336371882446119"
    ],
    "slots": {
-    "2026-12-11": [
-     "23:00"
-    ],
     "2026-12-12": [],
-    "2026-12-13": []
+    "2026-12-13": [],
+    "2026-12-14": []
    },
-   "last_checked": "2026-12-13 19:58",
+   "last_checked": "2026-12-14 10:36",
    "first_done": true,
    "scan_fail": 0
   },
@@ -12882,6 +12882,15 @@
      "status": "new",
      "attempts": 0,
      "found": "2026-12-13 06:31"
+    },
+    {
+     "id": "7718946790694849823",
+     "url": "https://www.tiktok.com/@thatvegancowgirl/video/7718946790694849823",
+     "caption": "this makes me choke up, but my parents did indeed sell the house to move closer to me ❤️‍🩹❤️‍🩹❤️‍🩹 Bella is so loved and missed beyond words #loss #birthtrauma #homebirth #griefjourney #stillbirth ",
+     "dur": 77,
+     "status": "new",
+     "attempts": 0,
+     "found": "2026-12-14 10:36"
     }
    ],
    "seen": [
@@ -13109,16 +13118,15 @@
     "7717455151052770591",
     "7717490071506668830",
     "7718425264975285534",
-    "7718580543155178783"
+    "7718580543155178783",
+    "7718946790694849823"
    ],
    "slots": {
-    "2026-12-11": [
-     "23:00"
-    ],
     "2026-12-12": [],
-    "2026-12-13": []
+    "2026-12-13": [],
+    "2026-12-14": []
    },
-   "last_checked": "2026-12-13 19:58",
+   "last_checked": "2026-12-14 10:36",
    "first_done": true,
    "scan_fail": 0
   },
@@ -17150,18 +17158,64 @@
     "7715495059688262934"
    ],
    "slots": {
-    "2026-12-11": [
-     "23:00"
-    ],
     "2026-12-12": [],
-    "2026-12-13": []
+    "2026-12-13": [],
+    "2026-12-14": []
    },
-   "last_checked": "2026-12-13 19:58",
+   "last_checked": "2026-12-14 10:36",
    "first_done": true,
    "scan_fail": 0
   }
  },
  "log": [
+  {
+   "t": "2026-12-14 10:36",
+   "l": "info",
+   "a": "amwjrmh1ckfrk",
+   "m": "check done: 0 new videos added to queue"
+  },
+  {
+   "t": "2026-12-14 10:36",
+   "l": "info",
+   "a": "amwjr264mgsn0",
+   "m": "check done: 1 new videos added to queue"
+  },
+  {
+   "t": "2026-12-14 10:36",
+   "l": "info",
+   "a": "amwjqyrg9oct3",
+   "m": "check done: 0 new videos added to queue"
+  },
+  {
+   "t": "2026-12-14 10:36",
+   "l": "info",
+   "a": "amwjqxz5jin1q",
+   "m": "check done: 0 new videos added to queue"
+  },
+  {
+   "t": "2026-12-14 10:36",
+   "l": "info",
+   "a": "amwjqsilru89u",
+   "m": "check done: 0 new videos added to queue"
+  },
+  {
+   "t": "2026-12-14 10:36",
+   "l": "info",
+   "a": "amwjqa6cruod7",
+   "m": "check done: 0 new videos added to queue"
+  },
+  {
+   "t": "2026-12-14 10:36",
+   "l": "info",
+   "a": "amwcd8ml6ywwg",
+   "m": "check done: 1 new videos added to queue"
+  },
+  {
+   "t": "2026-12-14 10:36",
+   "l": "info",
+   "a": "",
+   "m": "GitHub skipped runs for 14.6 hours (now running again)"
+  },
   {
    "t": "2026-12-13 19:58",
    "l": "info",
@@ -18913,57 +18967,9 @@
    "l": "info",
    "a": "amwjqyrg9oct3",
    "m": "check done: 0 new videos added to queue"
-  },
-  {
-   "t": "2026-11-29 03:35",
-   "l": "info",
-   "a": "amwjqxz5jin1q",
-   "m": "check done: 0 new videos added to queue"
-  },
-  {
-   "t": "2026-11-29 03:35",
-   "l": "info",
-   "a": "amwjqsilru89u",
-   "m": "check done: 0 new videos added to queue"
-  },
-  {
-   "t": "2026-11-29 03:35",
-   "l": "info",
-   "a": "amwjqa6cruod7",
-   "m": "check done: 0 new videos added to queue"
-  },
-  {
-   "t": "2026-11-29 03:35",
-   "l": "info",
-   "a": "amwcd8ml6ywwg",
-   "m": "check done: 0 new videos added to queue"
-  },
-  {
-   "t": "2026-11-29 03:35",
-   "l": "info",
-   "a": "",
-   "m": "GitHub skipped runs for 6.2 hours (now running again)"
-  },
-  {
-   "t": "2026-11-28 21:23",
-   "l": "info",
-   "a": "amwjrmh1ckfrk",
-   "m": "check done: 0 new videos added to queue"
-  },
-  {
-   "t": "2026-11-28 21:23",
-   "l": "info",
-   "a": "amwjr264mgsn0",
-   "m": "check done: 0 new videos added to queue"
-  },
-  {
-   "t": "2026-11-28 21:23",
-   "l": "info",
-   "a": "amwjqyrg9oct3",
-   "m": "check done: 0 new videos added to queue"
   }
  ],
- "last_run": "2026-12-13 19:58",
+ "last_run": "2026-12-14 10:36",
  "last_action": "auto",
  "fb_conn": "b486622699c168b0",
  "posted_ids": [
