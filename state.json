@@ -2769,6 +2769,15 @@
      "status": "new",
      "attempts": 0,
      "found": "2026-12-15 22:00"
+    },
+    {
+     "id": "7719683334359633182",
+     "url": "https://www.tiktok.com/@a_biology_teacher/video/7719683334359633182",
+     "caption": "Extraplot 12-15-26 #science #stem #extraplot #dailygames #graph ",
+     "dur": 71,
+     "status": "new",
+     "attempts": 0,
+     "found": "2026-12-16 12:59"
     }
    ],
    "seen": [
@@ -3085,16 +3094,17 @@
     "7710667679484415262",
     "7719230689480019231",
     "7711027003004177695",
-    "7711024753359785247"
+    "7711024753359785247",
+    "7719683334359633182"
    ],
    "slots": {
-    "2026-12-13": [],
     "2026-12-14": [],
     "2026-12-15": [
      "23:00"
-    ]
+    ],
+    "2026-12-16": []
    },
-   "last_checked": "2026-12-15 23:00",
+   "last_checked": "2026-12-16 12:59",
    "first_done": true,
    "scan_fail": 0
   },
@@ -5274,13 +5284,13 @@
     "7719177850380668199"
    ],
    "slots": {
-    "2026-12-13": [],
     "2026-12-14": [],
     "2026-12-15": [
      "23:00"
-    ]
+    ],
+    "2026-12-16": []
    },
-   "last_checked": "2026-12-15 23:00",
+   "last_checked": "2026-12-16 12:59",
    "first_done": true,
    "scan_fail": 0
   },
@@ -7380,13 +7390,13 @@
     "7719233572732734751"
    ],
    "slots": {
-    "2026-12-13": [],
     "2026-12-14": [],
     "2026-12-15": [
      "23:00"
-    ]
+    ],
+    "2026-12-16": []
    },
-   "last_checked": "2026-12-15 23:00",
+   "last_checked": "2026-12-16 12:59",
    "first_done": true,
    "scan_fail": 0
   },
@@ -8847,13 +8857,13 @@
     "7719262786781531406"
    ],
    "slots": {
-    "2026-12-13": [],
     "2026-12-14": [],
     "2026-12-15": [
      "23:00"
-    ]
+    ],
+    "2026-12-16": []
    },
-   "last_checked": "2026-12-15 23:00",
+   "last_checked": "2026-12-16 12:59",
    "first_done": true,
    "scan_fail": 0
   },
@@ -10643,13 +10653,13 @@
     "7719191327791156519"
    ],
    "slots": {
-    "2026-12-13": [],
     "2026-12-14": [],
     "2026-12-15": [
      "23:00"
-    ]
+    ],
+    "2026-12-16": []
    },
-   "last_checked": "2026-12-15 23:00",
+   "last_checked": "2026-12-16 12:59",
    "first_done": true,
    "scan_fail": 0
   },
@@ -13018,6 +13028,33 @@
      "status": "new",
      "attempts": 0,
      "found": "2026-12-15 22:00"
+    },
+    {
+     "id": "7719611519629085983",
+     "url": "https://www.tiktok.com/@thatvegancowgirl/video/7719611519629085983",
+     "caption": "Bella is so proud I just know it 🫶🥹 #abc #nightline #film #newstiktok #homebirth ",
+     "dur": 14,
+     "status": "new",
+     "attempts": 0,
+     "found": "2026-12-16 12:59"
+    },
+    {
+     "id": "7719698702335479054",
+     "url": "https://www.tiktok.com/@thatvegancowgirl/video/7719698702335479054",
+     "caption": "okayyyyy so this was crazy??? 12:30am tonight on @Nightline #abcnews #nightline #loss #griefjourney #homebirth ",
+     "dur": 61,
+     "status": "new",
+     "attempts": 0,
+     "found": "2026-12-16 12:59"
+    },
+    {
+     "id": "7719719139274771743",
+     "url": "https://www.tiktok.com/@thatvegancowgirl/video/7719719139274771743",
+     "caption": "beyond blessed #fyp ",
+     "dur": 15,
+     "status": "new",
+     "attempts": 0,
+     "found": "2026-12-16 12:59"
     }
    ],
    "seen": [
@@ -13249,16 +13286,19 @@
     "7718946790694849823",
     "7719252272441462047",
     "7719317085624470814",
-    "7719342305773243679"
+    "7719342305773243679",
+    "7719611519629085983",
+    "7719698702335479054",
+    "7719719139274771743"
    ],
    "slots": {
-    "2026-12-13": [],
     "2026-12-14": [],
     "2026-12-15": [
      "23:00"
-    ]
+    ],
+    "2026-12-16": []
    },
-   "last_checked": "2026-12-15 23:01",
+   "last_checked": "2026-12-16 12:59",
    "first_done": true,
    "scan_fail": 0
   },
@@ -17290,18 +17330,66 @@
     "7715495059688262934"
    ],
    "slots": {
-    "2026-12-13": [],
     "2026-12-14": [],
     "2026-12-15": [
      "23:00"
-    ]
+    ],
+    "2026-12-16": []
    },
-   "last_checked": "2026-12-15 23:01",
+   "last_checked": "2026-12-16 12:59",
    "first_done": true,
    "scan_fail": 0
   }
  },
  "log": [
+  {
+   "t": "2026-12-16 12:59",
+   "l": "info",
+   "a": "amwjrmh1ckfrk",
+   "m": "check done: 0 new videos added to queue"
+  },
+  {
+   "t": "2026-12-16 12:59",
+   "l": "info",
+   "a": "amwjr264mgsn0",
+   "m": "check done: 3 new videos added to queue"
+  },
+  {
+   "t": "2026-12-16 12:59",
+   "l": "info",
+   "a": "amwjqyrg9oct3",
+   "m": "check done: 0 new videos added to queue"
+  },
+  {
+   "t": "2026-12-16 12:59",
+   "l": "info",
+   "a": "amwjqxz5jin1q",
+   "m": "check done: 0 new videos added to queue"
+  },
+  {
+   "t": "2026-12-16 12:59",
+   "l": "info",
+   "a": "amwjqsilru89u",
+   "m": "check done: 0 new videos added to queue"
+  },
+  {
+   "t": "2026-12-16 12:59",
+   "l": "info",
+   "a": "amwjqa6cruod7",
+   "m": "check done: 0 new videos added to queue"
+  },
+  {
+   "t": "2026-12-16 12:59",
+   "l": "info",
+   "a": "amwcd8ml6ywwg",
+   "m": "check done: 1 new videos added to queue"
+  },
+  {
+   "t": "2026-12-16 12:59",
+   "l": "info",
+   "a": "",
+   "m": "GitHub skipped runs for 14.0 hours (now running again)"
+  },
   {
    "t": "2026-12-15 23:01",
    "l": "info",
@@ -19053,57 +19141,9 @@
    "l": "info",
    "a": "amwjqsilru89u",
    "m": "check done: 0 new videos added to queue"
-  },
-  {
-   "t": "2026-11-30 18:23",
-   "l": "info",
-   "a": "amwjqa6cruod7",
-   "m": "check done: 1 new videos added to queue"
-  },
-  {
-   "t": "2026-11-30 18:23",
-   "l": "info",
-   "a": "amwcd8ml6ywwg",
-   "m": "check done: 1 new videos added to queue"
-  },
-  {
-   "t": "2026-11-30 18:23",
-   "l": "info",
-   "a": "",
-   "m": "GitHub skipped runs for 10.7 hours (now running again)"
-  },
-  {
-   "t": "2026-11-30 07:39",
-   "l": "info",
-   "a": "amwjrmh1ckfrk",
-   "m": "check done: 0 new videos added to queue"
-  },
-  {
-   "t": "2026-11-30 07:39",
-   "l": "info",
-   "a": "amwjr264mgsn0",
-   "m": "check done: 2 new videos added to queue"
-  },
-  {
-   "t": "2026-11-30 07:39",
-   "l": "info",
-   "a": "amwjqyrg9oct3",
-   "m": "check done: 0 new videos added to queue"
-  },
-  {
-   "t": "2026-11-30 07:39",
-   "l": "info",
-   "a": "amwjqxz5jin1q",
-   "m": "check done: 0 new videos added to queue"
-  },
-  {
-   "t": "2026-11-30 07:39",
-   "l": "info",
-   "a": "amwjqsilru89u",
-   "m": "check done: 0 new videos added to queue"
   }
  ],
- "last_run": "2026-12-15 23:01",
+ "last_run": "2026-12-16 12:59",
  "last_action": "auto",
  "fb_conn": "b486622699c168b0",
  "posted_ids": [
