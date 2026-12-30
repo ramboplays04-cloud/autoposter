@@ -871,6 +871,15 @@
      "yt": "9M-qmcmtej0",
      "uploaded": "2026-12-05 05:10",
      "error": ""
+    },
+    {
+     "id": "7724968242933976351",
+     "url": "https://www.tiktok.com/@freakbobivy/video/7724968242933976351",
+     "caption": "post everything shower ",
+     "views": 1328,
+     "status": "new",
+     "attempts": 0,
+     "found": "2026-12-30 15:36"
     }
    ],
    "seen": [
@@ -947,7 +956,8 @@
     "7701242487184067853",
     "7710091228464844045",
     "7712701964395629837",
-    "7714746042628984094"
+    "7714746042628984094",
+    "7724968242933976351"
    ],
    "slots": {
     "2026-12-28": [
@@ -961,7 +971,7 @@
     ]
    },
    "owed": 0,
-   "last_checked": "2026-12-30 07:59",
+   "last_checked": "2026-12-30 15:36",
    "first_done": true
   }
  },
@@ -1033,6 +1043,12 @@
   "7436180982178368814"
  ],
  "log": [
+  {
+   "t": "2026-12-30 15:36",
+   "l": "info",
+   "a": "ymwcj6ohxpfxo",
+   "m": "check done: 1 new videos added to queue"
+  },
   {
    "t": "2026-12-30 07:59",
    "l": "info",
@@ -2826,15 +2842,9 @@
    "l": "info",
    "a": "ymwcj6ohxpfxo",
    "m": "00:55 slot - 2 video(s) to upload"
-  },
-  {
-   "t": "2026-11-13 03:42",
-   "l": "info",
-   "a": "ymwcj6ohxpfxo",
-   "m": "check done: 0 new videos added to queue"
   }
  ],
- "last_run": "2026-12-30 07:59",
+ "last_run": "2026-12-30 15:36",
  "last_action": "auto",
  "daily": {
   "2026-12-12": {
