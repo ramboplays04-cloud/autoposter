@@ -963,18 +963,18 @@
     "7724968242933976351"
    ],
    "slots": {
-    "2026-12-30": [
-     "00:55"
-    ],
     "2026-12-31": [
      "00:55"
     ],
     "2027-01-01": [
      "00:55"
+    ],
+    "2027-01-02": [
+     "00:55"
     ]
    },
    "owed": 0,
-   "last_checked": "2027-01-01 22:18",
+   "last_checked": "2027-01-02 03:52",
    "first_done": true
   }
  },
@@ -1047,6 +1047,24 @@
   "7724968242933976351"
  ],
  "log": [
+  {
+   "t": "2027-01-02 03:52",
+   "l": "info",
+   "a": "ymwcj6ohxpfxo",
+   "m": "no new videos in queue"
+  },
+  {
+   "t": "2027-01-02 03:52",
+   "l": "info",
+   "a": "ymwcj6ohxpfxo",
+   "m": "00:55 slot - 2 video(s) to upload"
+  },
+  {
+   "t": "2027-01-02 03:52",
+   "l": "info",
+   "a": "ymwcj6ohxpfxo",
+   "m": "check done: 0 new videos added to queue"
+  },
   {
    "t": "2027-01-01 22:18",
    "l": "info",
@@ -2828,27 +2846,9 @@
    "l": "success",
    "a": "ymwcj6ohxpfxo",
    "m": "video 137741 -> freakbobivy uploaded (youtu.be/DVz_btTZKBw)"
-  },
-  {
-   "t": "2026-11-15 03:56",
-   "l": "success",
-   "a": "ymwcj6ohxpfxo",
-   "m": "video 275022 -> freakbobivy uploaded (youtu.be/tOUAY65vP0c)"
-  },
-  {
-   "t": "2026-11-15 03:56",
-   "l": "info",
-   "a": "ymwcj6ohxpfxo",
-   "m": "00:55 slot - 2 video(s) to upload"
-  },
-  {
-   "t": "2026-11-15 03:56",
-   "l": "info",
-   "a": "ymwcj6ohxpfxo",
-   "m": "check done: 0 new videos added to queue"
   }
  ],
- "last_run": "2027-01-01 22:18",
+ "last_run": "2027-01-02 03:52",
  "last_action": "auto",
  "daily": {
   "2026-12-13": {
